@@ -1,0 +1,21 @@
+# ===== 密钥与环境变量（务必忽略）=====
+.env
+.env.*
+!.env.example
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+dist/
+build/
+
+# ===== IDE / Notebook =====
+.idea/
+.ipynb_checkpoints/
+
+# ===== 大文件与本地数据 =====
+models/
+.cache/
+*.log
